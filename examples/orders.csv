@@ -1,0 +1,4 @@
+order_id,customer,amount,status
+ORD-1001,Demo Robotics,1280.5,open
+ORD-1002,Sample Health,640,closed
+ORD-1003,Northwind Lab,310.75,open

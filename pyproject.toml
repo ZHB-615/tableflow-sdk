@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tableflow-sdk"
+version = "0.1.0"
+description = "A privacy-safe Python SDK and CLI for local files and Feishu/Lark table workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "ZHB-615" }]
+dependencies = [
+  "openpyxl>=3.1",
+  "requests>=2.31",
+]
+
+[project.scripts]
+tableflow = "tableflow_sdk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tableflow_sdk*"]

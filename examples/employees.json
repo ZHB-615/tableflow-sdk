@@ -1,0 +1,14 @@
+[
+  {
+    "employee_id": "E-001",
+    "name": "Alex Demo",
+    "department": "Operations",
+    "role": "Coordinator"
+  },
+  {
+    "employee_id": "E-002",
+    "name": "Taylor Sample",
+    "department": "Data",
+    "role": "Analyst"
+  }
+]
